@@ -1,7 +1,7 @@
 
 update-url: https://aogo.dpdns.org/update.json
 payment-url: https://aogo.dpdns.org/payment.json
-nodes-url: https://aogo.dpdns.org/config.yaml
+nodes-url: https://aogo.dpdns.org/nodes.yaml
 nodes:
   0:
     # - 127.0.0.1

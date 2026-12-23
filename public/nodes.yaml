@@ -1,0 +1,17 @@
+
+update-url: https://aogo.dpdns.org/update.json
+payment-url: https://aogo.dpdns.org/payment.json
+nodes-url: https://aogo.dpdns.org/nodes.yaml
+nodes:
+  0:
+    # - 127.0.0.1
+    - aogo.giize.com
+    - aogo.ddnsfree.com
+  1:
+    # - 127.0.0.1
+    - aogo.giize.com
+    - aogo.ddnsfree.com
+  2:
+    # - 127.0.0.1
+    - aogo.giize.com
+    - aogo.ddnsfree.com
